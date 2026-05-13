@@ -1,0 +1,6 @@
+@Budaairport_HostAddress = http://localhost:5122
+
+GET {{Budaairport_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
